@@ -10,9 +10,12 @@
   * could take hours !
   * Cover lens, ideally in a dark room or area and also covered with dark material
 `
-systemctl --user stop indi-allsky  
-cd /opt/indi-allsky  
-source virtualenv/indi-allsky/bin/activate  
+systemctl --user stop indi-allsky
+
+cd /opt/indi-allsky
+
+source virtualenv/indi-allsky/bin/activate
+
 ./darks.py sigmaclip  
 `
 * According to manual and advice, gain s/b 121 and offset s/b 10
