@@ -1,3 +1,5 @@
 AllSkySQM WiKi
 
- [[NOTES|notes]] 
+[[NOTES|notes]]
+
+[[USAGE|usage]]
