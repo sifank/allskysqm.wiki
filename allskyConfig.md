@@ -1,5 +1,32 @@
 ## Configuration for indi-allsky sqm
 
+### Web/Config/Image Image expire/Timelapse 
+* Set expire according to how large your sim card is 
+  * 32gb ~ 4 days
+
+### Web/Config/Camera/Image FITS headers
+* Turn on save FITS files
+* Fill out the headers fields
+  * INSTRUME
+  * OBSERVER
+  * SITE
+  * OBJECT
+  * NOTES
+* Note, these field names can be changed as well
+
+### Web/Config/Camera/Image Image Labels
+* Turn on
+```
+{timestamp:%Y%m%d %H:%M:%S}
+Exposure {exposure:0.6f}
+Gain {gain:d}
+Temp {temp:0.1f}{temp_unit:s}
+Stars {stars:d}\nSQM {sqm:0.0f}
+SQM {sqm:0.0f}
+Moon Alt {moon_alt:0.1f}
+Moon Phase {moon_phase:0.1f}%
+```
+
 ### Web/Config/Camera/Camera Config
 * For ASI294mc-pro
 ```
