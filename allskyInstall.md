@@ -1,6 +1,6 @@
 ## Installing Aaron's indi-allsky
 
-* [[Following|https://github.com/aaronwmorris/indi-allsky Following indi-allsky]]
+* [[Reference Aaron's indi-allsky WiKi|https://github.com/aaronwmorris/indi-allsky Following indi-allsky]]
 
 ```
 # as root
