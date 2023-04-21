@@ -32,6 +32,12 @@ set titlestring=%t
 ```
 
 ### Create sqm user
+* Set password to 'allskysqm'
+```
+adduser sqm
+```
+* Modify /etc/group, add sqm to dialout group
+* Also change root's password to the same
 
 ### Setup .bashrc for root and sqm
 * [.bashrc file](https://github.com/sifank/allskysqm/blob/main/bashrc)
@@ -53,4 +59,12 @@ network:
 * netplan generate
 * netplan apply
 
-***
+### [[Setup WiFi HotSpot|WiFiHotspot]]
+
+### [[Setup RTC|RTC]]
+
+### [[Setup GPS|GPS]]
+
+### [[Setup Env Sensors|EnvSensors]]
+
+
