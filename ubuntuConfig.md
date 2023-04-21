@@ -34,7 +34,7 @@ set titlestring=%t
 ### Create sqm user
 
 ### Setup .bashrc for root and sqm
-
+* [.bashrc file](https://github.com/sifank/allskysqm/blob/main/bashrc)
 
 ### Configure dhcp for wired 
 * /etc/netplan/10-network-manager-all.yaml
