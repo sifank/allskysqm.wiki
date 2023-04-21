@@ -6,7 +6,8 @@
 {
     "PROPERTIES": {
         "CCD_CONTROLS": {
-            "BandWidth": 40
+            "BandWidth": 40,
+            "Offset" : 10
         },
         "CCD_TEMP_RAMP": {
             "RAMP_SLOPE": 5,
@@ -20,7 +21,8 @@
 {
     "PROPERTIES": {
         "CCD_CONTROLS": {
-            "BandWidth": 40
+            "BandWidth": 40,
+            "Offset" : 10
         }
     },
     "SWITCHES": {
