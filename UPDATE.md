@@ -14,9 +14,7 @@ systemctl --user stop gunicorn-indi-allsky.socket
 systemctl --user start indi-allsky
     # or better yet, reboot
 ```
+
  * Update VERSION file (/opt/KOBS/allskyscripts/setVersion)
  * Rebrand (/opt/KOBS/allskyscripts/Rebrand)
- * Then apply the mods
-   * /opt/KOBS/allskyscripts/Rebrand
-   * /opt/KOBS/allskyscripts/setVersion
-   * /opt/KOBS/allskyscripts/addFITShdr
+ * Add FITS headers (/opt/KOBS/allskyscripts/addFITShdr)
