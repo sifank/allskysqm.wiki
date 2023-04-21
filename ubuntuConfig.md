@@ -1,5 +1,6 @@
 ## Building out Ubuntu
 
+* [[Hardware Configuration|HardwareConfig]]
 * Using server only: ubuntu-22.04.1-preinstalled-server-arm64+raspi.img
 ```
 apt -y install net-tools openssh-server i2c-tools python3-rpi.gpio python3-smbus kate python3-pip locate
@@ -54,7 +55,7 @@ adduser sqm
 * Also change root's password to the same
 
 ### Setup .bashrc for root and sqm
-* [.bashrc file](https://github.com/sifank/allskysqm/blob/main/bashrc)
+* [[.bashrc file|https://github.com/sifank/allskysqm/blob/main/bashrc]]
 
 ### Configure dhcp for wired 
 * /etc/netplan/10-network-manager-all.yaml
