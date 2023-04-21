@@ -1,5 +1,8 @@
 ## Useful Utilities:
 
-* envStatus                 # displays all sensors, gives warnings if one is not responding
-* fitsheader [filename]     # to manually list a fits file's headers
-* fitslist                  # lists all fits files under the web dir
+* envStatus
+  * Displays all sensors, gives warnings if one is not responding
+* fitsheader [filename]
+  * Manually list a fits file's headers
+* fitslist 
+  * Lists all fits files under the web dir
