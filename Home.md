@@ -1,9 +1,11 @@
 AllSkySQM WiKi
 
-[[Notes|notes]]
+[[Important notes|notes]]
 
-[[Usage|usage]]
+[[How to Use|usage]]
 
-[[Update|UPDATE]]
+[[Issues|ISSUES]]
 
-[[Release for public|RELEASE]]
+[[Updating the SQM|UPDATE]]
+
+[[Prepare for public release|RELEASE]]
