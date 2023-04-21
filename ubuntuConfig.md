@@ -94,6 +94,8 @@ dtparam=eth_led1=4
 
 ### [[Setup GPS|GPS]]
 
+### [[Setup VNC|VNC]]
+
 ### [[Setup Env Sensors|EnvSensors]]
 
 ### Add to crontab (as root)
