@@ -14,9 +14,10 @@ touch /opt/KOBS/allskyscripts/infobox.html
 * [[infoboxupdater|https://github.com/sifank/allskysqm/blob/main/infoboxupdater]]
 
 ### Create/add these scripts to /opt/KOBS
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/envStatus]]
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/ms6807]]
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/htu31d]]
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/skytemp]]
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/gpsStat]]
-* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/setGPStime]]
+* [[envStatus|https://github.com/sifank/allskysqm/blob/main/envStatus]]
+* [[ms6807|https://github.com/sifank/allskysqm/blob/main/ms6807]]
+* [[htu31d|https://github.com/sifank/allskysqm/blob/main/htu31d]]
+* [[skytemp|https://github.com/sifank/allskysqm/blob/main/skytemp]]
+* [[gpsStat|https://github.com/sifank/allskysqm/blob/main/gpsStat]]
+* [[setGPStime|https://github.com/sifank/allskysqm/blob/main/setGPStime]]
+* [[fitslist|https://github.com/sifank/allskysqm/blob/main/fitslist]]
