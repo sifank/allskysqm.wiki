@@ -9,6 +9,6 @@ touch /opt/KOBS/allskyscripts/allskyt.xt
 touch /opt/KOBS/allskyscripts/infobox.html
 ```
 
-### Create the scripts
-[[allskyupdater|https://github.com/sifank/allskysqm/blob/main/allskyupdater]]
-[[infoboxupdater|https://github.com/sifank/allskysqm/blob/main/infoboxupdater]]
+### Create/add these scripts to /opt/KOBS/allskyscripts/
+* [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/allskyupdater]]
+* [[infoboxupdater|https://github.com/sifank/allskysqm/blob/main/infoboxupdater]]
