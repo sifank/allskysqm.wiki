@@ -1,4 +1,4 @@
-* As the owning user:
+* As the owning user (sqm):
 ```
 cd /opt/indi-allsky
 git pull origin master
