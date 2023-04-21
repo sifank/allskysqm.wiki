@@ -1,0 +1,63 @@
+## Configuration for indi-allsky sqm
+
+### Web/Config/Camera/Camera Config
+* For ASI294mc-pro
+```
+{
+    "PROPERTIES": {
+        "CCD_CONTROLS": {
+            "BandWidth": 40
+        },
+        "CCD_TEMP_RAMP": {
+            "RAMP_SLOPE": 5,
+            "RAMP_THRESHOLD": 0.5
+        }
+    }
+}
+```
+* For ASI120mc
+```
+{
+    "PROPERTIES": {
+        "CCD_CONTROLS": {
+            "BandWidth": 40
+        }
+    },
+    "SWITCHES": {
+        "CCD_VIDEO_FORMAT": {
+            "on": [
+                "ASI_IMG_RAW16"
+            ],
+            "off": [
+                "ASI_IMG_RAW8"
+            ]
+        }
+    }
+}
+```
+
+### Web/Config/Camera/Image/Fonts
+* For ASI294mc-pro
+```
+FONT:           Sans-Serif
+FONT_HEIGHT:    60
+FONT_X:         10
+FONT_Y:         40
+FONT_COLOR:     200,200,200
+FONT_SCALE:     1.5
+FONT_THICKNESS: 4
+FONT_OUTLINE:   true
+DATE_FORMAT:    %Y%m%d %H:%M:%S
+```
+* For ASI120mc
+```
+FONT:           Sans-Serif
+FONT_HEIGHT:    20
+FONT_X:         5
+FONT_Y:         20
+FONT_COLOR:     230,230,230
+FONT_SCALE:     .5
+FONT_THICKNESS: 2
+FONT_OUTLINE:   true
+DATE_FORMAT:    %Y%m%d %H:%M:%S
+```
