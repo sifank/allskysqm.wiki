@@ -16,7 +16,7 @@ sudo systemctl disable bluetooth.service
 ```
 
 * Add to [All] in /boot/firmware/config.txt
-``
+```
 # for chrony and gps
 enable_uart=1
 init_uart_baud=9600
