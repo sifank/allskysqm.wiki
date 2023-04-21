@@ -40,12 +40,4 @@ source virtualenv/indi-allsky/bin/activate
 ./allsky.py run
 ```
 
-### Add extra fields in info box (lower left corner of web pages)
-* (I think this is covered elsewhere)
-* (path to allskyupdater
-* Add crontab entry to run this every 2 mins and output to /opt/KOBS/allskyscripts/infoboxupdater
-```
-# Every 2 min update info box info
-*/2 * * * * /opt/KOBS/allskyscripts/infoboxupdater > /opt/KOBS/allskyscripts/infobox.html
-```
 
