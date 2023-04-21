@@ -1,5 +1,8 @@
 ## Configuration for indi-allsky sqm
 
+### Web/Config/Image Extra Image Text File
+* Set to: /opt/KOBS/allskyscripts/infoboxupdater
+
 ### Web/Config/Image Image expire/Timelapse 
 * Set expire according to how large your sim card is 
   * 32gb ~ 4 days
