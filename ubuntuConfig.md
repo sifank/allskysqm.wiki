@@ -16,7 +16,7 @@ apt autoremove
 apt autoclean
 ```
 
-=== Create swap file
+### Create swap file
 ```
 swapon --show
 fallocate -l 1G /root/swapfile
