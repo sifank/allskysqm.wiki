@@ -1,7 +1,6 @@
 ## Setting up the RTC (I2C PCF8523)
 
 == PCF8523 RTC
-
 * Verify i2c device 0x68 exists
 ```
 i2cdetect -y 1
