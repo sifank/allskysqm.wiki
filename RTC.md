@@ -13,8 +13,15 @@ sudo echo pcf8523 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
 
 * Verify i2c device 0x68 is now set to 'UU'
 ```
+i2cdetect -y 1
+```
+
+* Test and set the RTC
+```
 hwclock -r or hwclock --show #see what it's currently set to
 hwclock --set --date="2023-04-15 23:23:00" # manually set it
+# or
+hwclock systohc  # set the hardware clock to the system time
 ```
 
 * Repeat the read to verify it's set
