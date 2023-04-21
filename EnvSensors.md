@@ -11,4 +11,4 @@ touch /opt/KOBS/allskyscripts/infobox.html
 
 ### Create the scripts
 [[allskyupdater|https://github.com/sifank/allskysqm/blob/main/allskyupdater]]
-[[infoboxupdater|
+[[infoboxupdater|https://github.com/sifank/allskysqm/blob/main/infoboxupdater]]
