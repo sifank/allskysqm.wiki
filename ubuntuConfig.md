@@ -1,8 +1,40 @@
 ## Building out Ubuntu
 
+* Using server only: ubuntu-22.04.1-preinstalled-server-arm64+raspi.img
+```
+apt -y install net-tools openssh-server
+ifconfig #note address
+```
 
+### Update system to latest os
+```
+apt update
+apt -y full-upgrade
+apt autoremove
+apt autoclean
+```
 
-***
+### Update to full vim
+```
+apt-get update
+apt-get install apt-file
+apt-file update
+apt-get install vim
+```
+* Options for .vimrc file
+```
+set number
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set titlestring=%t
+```
+
+### Create sqm user
+
+### Setup .bashrc for root and sqm
+
 
 ### Configure dhcp for wired 
 * /etc/netplan/10-network-manager-all.yaml
@@ -10,7 +42,7 @@
 # Let NetworkManager manage all devices on this system
 network:
   version: 2
-  #renderer: NetworkManager
+  renderer: NetworkManager
   ethernets:
           eth0:
             dhcp4: true
