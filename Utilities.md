@@ -1,5 +1,5 @@
 ## Useful Utilities:
-
+* These are all located under /opt/KOBS and are in the users path (.bashrc)
 * envStatus
   * Displays all sensors, gives warnings if one is not responding
 * fitsheader [filename]
