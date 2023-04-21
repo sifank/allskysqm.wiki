@@ -63,3 +63,23 @@ FONT_THICKNESS: 2
 FONT_OUTLINE:   true
 DATE_FORMAT:    %Y%m%d %H:%M:%S
 ```
+
+### Web/Config/Camera/CCD Cooling
+* Turn on
+* Set to -10
+
+### Set or change the privileged web user
+```
+# As user (sqm)
+cd /opt/indi-allsky
+source virtualenv/indi-allsky/bin/activate
+
+#New Users
+./misc/usertool.py adduser -u sqm
+
+#Change password (set to allskysqm)
+./misc/usertool.py resetpass -u sqm
+
+#Set user as administrator
+./misc/usertool.py setadmin -u username
+```
