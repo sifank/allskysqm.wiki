@@ -47,6 +47,15 @@ source virtualenv/indi-allsky/bin/activate
 ```
 
 ### Rebranding (URL pages to 'SQM')
+* Create/add the addFITShdr script to /opt/KOBS/allskyscripts/
+ * [[addFITShdr script|
+ * See /opt/KOBS/allskyscripts/addFITShdr
+   * this is not working atm, but manually copy/paste into /opt/indi-allsky/indi_allsky/image.py
+
 
 ### Add environmental metadata to FITS headers
+=== Create the addFITShdr script
+ * [wiki:allskyFITShdr Run the addFITShdr script: /opt/KOBS/allskyscripts/addFITShdr]
+ * See /opt/KOBS/allskyscripts/addFITShdr
+   * this is not working atm, but manually copy/paste into /opt/indi-allsky/indi_allsky/image.py
 
