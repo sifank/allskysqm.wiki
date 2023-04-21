@@ -4,7 +4,8 @@
     * [​https://allskysqm/](https://allskysqm/) 
     * or [​https://allskysqm.local/](https://allskysqm.local/) 
     * or [​https://192.168.10.1/tps://allskysqm/](https://192.168.10.1/tps://allskysqm/) 
-    * or [​https://allskysqm.local/](https://allskysqm.local/) or [​https://192.168.10.1/](https://192.168.10.1/)
+    * or [​https://allskysqm.local/](https://allskysqm.local/) 
+    * or [​https://192.168.10.1/](https://192.168.10.1/)
     * Note: first time it will complain about the certificate, scroll down and answer yes to accept and probably yes again
     * Login: admin/allskysqm 
 
