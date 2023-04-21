@@ -18,4 +18,4 @@
 * Copy in from /opt/KOBS/sqm: envStatus, startGPSD
 * Remove lux info from envStatus and allskyupdater
 * Remove dynSysInfo and staticSysInfo from /opt/KOBS and from crontab
-* Remove user sifan's info (.ssh esp), change password
+* Remove user sifan's info (.ssh esp), change password, groups, etc
