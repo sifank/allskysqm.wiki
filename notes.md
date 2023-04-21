@@ -1,4 +1,5 @@
-## Access:
+## NOTES:
+### Access:
   * Wifi Hotspot: 
     * SSID: sqm
     * Password: allskysqm
@@ -13,9 +14,7 @@
     * `vncviewer allskysqm:1`
     * Passwd: allskysqm
 
-## Pages do not update/refresh right away, you may need to manually refresh the page
-
-## How to take darks
+### How to take darks
   * could take hours !
   * Cover lens, ideally in a dark room or area and also covered with dark material
 ```
@@ -25,4 +24,6 @@ source virtualenv/indi-allsky/bin/activate
 ./darks.py sigmaclip
 ```
 
-## According to manual and advice, gain s/b 121 and offset s/b 10
+### Misc
+* Pages do not update/refresh right away, you may need to manually refresh the page
+* According to manual and advice, gain s/b 121 and offset s/b 10
