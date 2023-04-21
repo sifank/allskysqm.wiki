@@ -1,4 +1,5 @@
 ## NOTES:
+* [Aaron's indi-allsky WiKi](https://github.com/aaronwmorris/indi-allsky/wiki)
 ### Access:
   * Wifi Hotspot: 
     * SSID: sqm
