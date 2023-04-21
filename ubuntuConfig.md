@@ -16,6 +16,18 @@ apt autoremove
 apt autoclean
 ```
 
+=== Create swap file
+```
+swapon --show
+fallocate -l 1G /root/swapfile
+chmod 600 /root/swapfile 
+mkswap swapfile 
+swapon /root/swapfile
+vi /etc/fstab   # /root/swapfile swap swap defaults 0 0
+swapon --show
+top
+```
+
 ### Update to full vim
 ```
 apt-get update
@@ -61,6 +73,21 @@ network:
 * netplan generate
 * netplan apply
 
+### Disable RPI LEDs
+ * Edit /boot/firmware/config.txt, add:
+```
+# Disable the PWR LED
+dtparam=pwr_led_trigger=none
+dtparam=pwr_led_activelow=off
+# Disable the Activity LED
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=off
+# Disable ethernet port LEDs
+dtparam=eth_led0=4
+dtparam=eth_led1=4
+```
+* reboot
+
 ### [[Setup WiFi HotSpot|WiFiHotspot]]
 
 ### [[Setup RTC|RTC]]
@@ -68,5 +95,18 @@ network:
 ### [[Setup GPS|GPS]]
 
 ### [[Setup Env Sensors|EnvSensors]]
+
+### Add to crontab (as root)
+```# m h  dom mon dow   command
+
+# Set the system clock to the RTC
+@reboot /usr/sbin/hwclock --hctosys
+
+# Every 2 min update stats for allsky image
+*/2 * * * * /opt/KOBS/allskyscripts/allskyupdater > /opt/KOBS/allskyscripts/allsky.txt
+
+# Every 2 min update info box info
+*/2 * * * * /opt/KOBS/allskyscripts/infoboxupdater > /opt/KOBS/allskyscripts/infobox.html
+```
 
 
