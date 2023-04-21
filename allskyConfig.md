@@ -1,7 +1,10 @@
 ## Configuration for indi-allsky sqm
 
 ### Web/Config/Image Extra Image Text File
-* Set to: /opt/KOBS/allskyscripts/infoboxupdater
+* Set to: /opt/KOBS/allskyscripts/allsky.txt
+
+### Web/Config/Admin Extra Image HTML File (for InfoBox)
+* Set to: /opt/KOBS/allskyscripts/infobox.html
 
 ### Web/Config/Image Image expire/Timelapse 
 * Set expire according to how large your sim card is 
