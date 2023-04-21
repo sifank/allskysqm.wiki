@@ -1,7 +1,9 @@
 AllSkySQM WiKi
 
-[[NOTES|notes]]
+[[Notes|notes]]
 
-[[USAGE|usage]]
+[[Usage|usage]]
 
-[[UPDATE|UPDATE]]
+[[Update|UPDATE]]
+
+[[Release for public|RELEASE]
