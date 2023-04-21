@@ -6,4 +6,4 @@ AllSkySQM WiKi
 
 [[Update|UPDATE]]
 
-[[Release for public|RELEASE]
+[[Release for public|RELEASE]]
