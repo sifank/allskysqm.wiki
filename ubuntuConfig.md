@@ -2,7 +2,9 @@
 
 * Using server only: ubuntu-22.04.1-preinstalled-server-arm64+raspi.img
 ```
-apt -y install net-tools openssh-server
+apt -y install net-tools openssh-server i2c-tools python3-rpi.gpio python3-smbus kate python3-pip locate
+pip3 install adafruit-circuitpython-hts221 adafruit-circuitpython-ms8607 adafruit-circuitpython-htu31d adafruit-circuitpython-tsl2591 adafruit-blinka astropy hidapi psutil
+
 ifconfig #note address
 ```
 
