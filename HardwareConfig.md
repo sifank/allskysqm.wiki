@@ -14,8 +14,9 @@
 * USB C to USB Short Connector, 0.5 ft, 2-pk (RPI to Camera)
 * 2 * CR1220 batteries (for GPS and RTC)
 * 12V 5A AC power adapter and/or 12v Li battery for UPS, 5 Ah
+  * Female 2.5mm 12V connector for buck converter to Y splitter cable
 * 12V 'Y' splitter cable (f to 2* M), splits incoming pwr to camera and buck converter for RPI
-* [[Extra high Raspberry Pi4 case\https://www.adafruit.com/product/5040]]
+* [[Extra high Raspberry Pi4 case|https://www.adafruit.com/product/5040]]
 
 
 * I2C chain
