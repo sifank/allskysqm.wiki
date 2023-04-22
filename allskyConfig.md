@@ -1,5 +1,11 @@
 ## Configuration for indi-allsky sqm
 
+### Web/Config/Image Image Scaling
+* Set to 70
+
+### Web/Config/Image FFMPEG Frame Rate
+* Set to 50
+
 ### Web/Config/Image Extra Image Text File
 * Set to: /opt/KOBS/allskyscripts/allsky.txt
 
