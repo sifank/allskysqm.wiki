@@ -12,6 +12,8 @@
 * Enhancement Ability to set the exposure time (no auto adjust)
 
 ### Solved/Done:
+* At twilight, gets out of memory and crashes
+  * Reset the image scaling for FFMPEG to 50 and Image scale for timelapse to 70 
 * After manual time set, allsky spins on camera BUSY: using an RTC now
 * At dusk and dawn, kernel gets out of memory error and kills indi-allsky
   * Must enable time-lapse in config 
