@@ -1,6 +1,5 @@
 ### Current issues:
 
-* Both the indiserver and indi-allsky services were in 'failed' state at 5:43am (morning twilight)
 * Need to turn off one LED on the rpi and cover the gps led
 * Not sure what will happen with time in a different time zone from PST/PDT
     * I don't think the software will update the RTC, but GPS will get it right
