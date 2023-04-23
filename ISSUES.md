@@ -2,8 +2,8 @@
 
 * Need to turn off one LED on the rpi and cover the gps led
 * Not sure what will happen with time in a different time zone from PST/PDT
-    * I don't think the software will update the RTC, but GPS will get it right
-    * I also don't think clicking the update time on the web page will update the RTC, but maybe this is ok
+    * Doing some repairs, had the rtc out, when back in image-worker dies (same issue before when time is off)
+    * Need to write a script that waits for good gps signal then sets hwclock
 
 ### Enhancements:
 * Enhancement Eliminate the exposure time cap
