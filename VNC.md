@@ -25,7 +25,7 @@ ExecStop=/usr/bin/vncserver -kill :%i
 [Install]
 WantedBy=multi-user.target
 ```
-* To set the passwd:  vncpasswd 
+* To set the passwd (as user sqm):  vncpasswd 
   * Set to allskysqm
 
 * then enable service
