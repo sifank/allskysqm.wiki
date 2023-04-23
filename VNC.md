@@ -25,6 +25,8 @@ ExecStop=/usr/bin/vncserver -kill :%i
 [Install]
 WantedBy=multi-user.target
 ```
+* To set the passwd:  vncpasswd 
+  * Set to allskysqm
 
 * then enable service
 ```
@@ -33,5 +35,5 @@ sudo systemctl enable vncserver@1.service
 sudo systemctl start vncserver@1
 sudo systemctl status vncserver@1
 ```
-* To set the passwd:  vncpasswd
+
 * reboot
