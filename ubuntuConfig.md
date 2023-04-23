@@ -22,7 +22,7 @@ apt autoclean
 swapon --show
 fallocate -l 1G /root/swapfile
 chmod 600 /root/swapfile 
-mkswap swapfile 
+mkswap /root/swapfile 
 swapon /root/swapfile
 vi /etc/fstab   # /root/swapfile swap swap defaults 0 0
 swapon --show
