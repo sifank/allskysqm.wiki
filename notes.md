@@ -9,10 +9,11 @@
     * Management: [​https://allskysqm.local](https://allskysqm.local/)
       * Auth:  sqm/allskysqm
   * SSH: 
-    * [​sqm@allskysqm.local](mailto:sqm@allskysqm.local)
+    * ​sqm@allskysqm.local
     * Login: sqm/allskysqm 
   * VNC: 
-    * `vncviewer allskysqm:1`
+    * vncviewer allskysqm.local:1
+    * or vncviewer 10.42.0.1:1
     * Passwd: allskysqm
 
 ### How to take darks
