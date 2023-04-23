@@ -1,13 +1,10 @@
 * Apply power and wait ~1 min for startup
   * Connect to WiFi hotspot: allskysqm/allskysqm 
   * Connect to sqm web pages: 
-    * [​https://allskysqm/](https://allskysqm/) 
-    * or [​https://allskysqm.local/](https://allskysqm.local/) 
-    * or [​https://192.168.10.1/tps://allskysqm/](https://192.168.10.1/tps://allskysqm/) 
-    * or [​https://allskysqm.local/](https://allskysqm.local/) 
-    * or [​https://192.168.10.1/](https://192.168.10.1/)
+    * https://allskysqm.local/
+    * or https://10.42.0.1/
   * Note: first time it will complain about the certificate, scroll down and answer yes to accept and probably yes again
-  * Login: admin/allskysqm 
+  * Login: sqm/allskysqm 
 
 * Wait for a current image on the 'Latest' page, refresh as needed
 * Enter location and observer on 'Config' page in the FITs fields
