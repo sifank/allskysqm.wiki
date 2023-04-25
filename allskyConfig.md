@@ -120,5 +120,5 @@ source virtualenv/indi-allsky/bin/activate
 ./misc/usertool.py resetpass -u sqm
 
 #Set user as administrator
-./misc/usertool.py setadmin -u username
+./misc/usertool.py setadmin -u sqm
 ```
