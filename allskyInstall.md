@@ -2,7 +2,7 @@
 
 * [[Reference Aaron's indi-allsky WiKi|https://github.com/aaronwmorris/indi-allsky Following indi-allsky]]
 
-* [[Grap the 'Pull Request #' from Aaron's WiKi code page|https://github.com/aaronwmorris/indi-allsky]]
+* [[Note the 'Pull Request #' from Aaron's WiKi code page|https://github.com/aaronwmorris/indi-allsky]]
   * Replace 'xx' with that number:
 ```
 echo -n "PR: xx" > /opt/indi-allsky/VERSION
