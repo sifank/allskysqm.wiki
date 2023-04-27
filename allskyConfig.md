@@ -36,7 +36,7 @@
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
-Stars {stars:d}\nSQM {sqm:0.0f}
+Stars {stars:d}
 SQM {sqm:0.0f}
 Moon Alt {moon_alt:0.1f}
 Moon Phase {moon_phase:0.1f}%
