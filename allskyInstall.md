@@ -2,12 +2,6 @@
 
 * [[Reference Aaron's indi-allsky WiKi|https://github.com/aaronwmorris/indi-allsky Following indi-allsky]]
 
-* [[Note the 'Pull Request #' from Aaron's WiKi code page|https://github.com/aaronwmorris/indi-allsky]]
-  * Replace 'xx' with that number:
-```
-echo -n "PR: xx" > /opt/indi-allsky/VERSION
-```
-
 ```
 # as root
 chmod 777 /opt
@@ -99,3 +93,10 @@ if not v:
 
 * There is a script to do this but it has issues (that last release changed things...)
  * [[addFITShdr script|https://github.com/sifank/allskysqm/blob/main/addFITShdr]]
+
+### [[Note the 'Pull Request #' from Aaron's WiKi code page|https://github.com/aaronwmorris/indi-allsky]]
+  * Replace 'xx' with that number:
+```
+echo -n "PR: xx" > /opt/indi-allsky/VERSION
+```
+
