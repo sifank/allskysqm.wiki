@@ -1,5 +1,6 @@
 ### Current issues:
 
+* Add program to wait for GPS fix then update hwclock and sysclock
 * Need to turn off one LED on the rpi and cover the gps led
 * Not sure what will happen with time in a different time zone from PST/PDT
     * Doing some repairs, had the rtc out, when back in image-worker dies (same issue before when time is off)
