@@ -1,10 +1,10 @@
 ## Configuration for indi-allsky sqm
 
 ### Web/Config/Image FFMPEG Frame Rate
-* Set to 25
+* Set to 20
 
 ### Web/Config/Image FFMPEG Scaling
-* Set to 75
+* Set to 50
 
 ### Web/Config/Image 
 * Image file type: PNG
