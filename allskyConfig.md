@@ -83,8 +83,8 @@ Target CCD Temp:-15
             "Offset" : 10
         },
         "CCD_TEMP_RAMP": {
-            "RAMP_SLOPE": 5,
-            "RAMP_THRESHOLD": 0.5
+            "RAMP_SLOPE": 10,
+            "RAMP_THRESHOLD": 2.0
         }
     }
 }
