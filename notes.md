@@ -16,6 +16,10 @@
     * or vncviewer 10.42.0.1:1
     * Passwd: allskysqm
 
+### Bulk download
+* Images are located on the sim card under:
+  * /var/www/html/allsky/images/[ccdxxxx]/[date]/[day or night]/[hr_min]/[ccdxxxxx.fits or .png]
+
 ### How to take darks
   * could take hours !
   * Cover lens, ideally in a dark room or area and also covered with dark material
