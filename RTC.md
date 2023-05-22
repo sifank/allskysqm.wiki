@@ -79,5 +79,6 @@ dtoverlay=i2c-rtc,pcf8523,addr=0x68
 
 * To remove new_device:
 ```
-cat /dev/null > ./devices/platform/soc/fe804000.i2c/i2c-1/new_device
+cat /dev/null > /sys/class/i2c-adapter/i2c-1/new_device
+( ?? cat /dev/null > ./devices/platform/soc/fe804000.i2c/i2c-1/new_device)
 ```
