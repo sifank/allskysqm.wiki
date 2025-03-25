@@ -3,7 +3,7 @@
 cd /opt/indi-allsky
 systemctl --user stop indi-allsky
 (?) systemctl --user stop gunicorn-indi-allsky.socket
-git pull origin master
+git pull origin main
    if issues
      git fetch --all
      git reset --hard origin
