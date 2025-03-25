@@ -1,12 +1,12 @@
 * As the owning user (sqm):
 ```
 cd /opt/indi-allsky
-git pull origin master
-   # if issues
-   # git fetch --all
-   # git reset --hard origin/master
 systemctl --user stop indi-allsky
-systemctl --user stop gunicorn-indi-allsky.socket
+(?) systemctl --user stop gunicorn-indi-allsky.socket
+git pull origin master
+   if issues
+     git fetch --all
+     git reset --hard origin
 ./setup.sh
     #If you get a message about repositories not being valid, you may have to re-enable NTP time sync
     #  sudo timedatectl set-ntp true
