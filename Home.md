@@ -1,5 +1,7 @@
 ## **AllSkySQM WiKi**
 
+[[Components]]
+
 [[Important notes|notes]]
 
 [[How to Use|usage]]
