@@ -8,7 +8,7 @@
     • Case/enclosure, if left outside then need waterproof one plus plastic dome for camera
 
 # Optional Components:
-    • USB GPS (Amazon, [Stratux GPYes 2.0 u-blox 8 USB GP](https://www.amazon.com/gp/f.html?C=3E92MSAD2LHAU&K=2EFPQ1F8T48MX&M=urn:rtn:msg:20250303230902b731aeb3ee5b4be787c53b840db0p0na&R=2ZWT0NCOWU4YW&T=C&U=%2Fdp%2FB0716BK5NT%3Fref_%3Dpe_125775000_1044873430_fed_asin_title&H=ZTVPBR4EXMR9AZEXTPG4D9J2144A&ref_=pe_125775000_1044873430_fed_asin_title)S)
+    • USB GPS (Amazon, [Stratux GPYes 2.0 u-blox 8 USB GP](Amazon)
     • SHT45 shielded Temp/Hum I2C sensor (AliExpress)
     • MS8607 I2c Temp/Hum/Pres – used for internal case (Adafruit)
     • TSL2591 I2C Lux sensor (Adafruit)
